@@ -2,6 +2,6 @@
   "recommendations": [
     "usernamehw.errorlens",
     "dbaeumer.vscode-eslint",
-    "pflannery.vscode-versionlens",
+    "legalfina.npm-version-lens",
   ]
 }
